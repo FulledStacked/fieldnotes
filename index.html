@@ -3,60 +3,57 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Understory Studio — Small software, quietly made.</title>
-  <meta name="description" content="Small software, quietly made. Local-first tools that respect your data, your attention, and your time." />
+  <title>Fieldnotes — A local-first journal</title>
+  <meta name="description" content="A local-first journal that writes to markdown files on your machine. No account, no cloud, no lock-in." />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
 </head>
 <body>
   <header class="masthead">
     <div class="masthead-inner">
-      <a href="/understory/" class="brand">
-        <span class="brand-mark">U</span>
-        <span class="brand-name">Understory</span>
+      <a href="./" class="brand">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Fieldnotes</span>
       </a>
       <nav class="nav">
-        <a href="#projects">Projects</a>
-        <a href="#manifesto">Manifesto</a>
-        <a href="https://github.com/FulledStacked/understory" target="_blank" rel="noopener">GitHub</a>
+        <button id="new-note" class="btn-primary">New note</button>
+        <button id="export-all" class="btn-ghost">Export all</button>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <p class="eyebrow">Understory Studio · Est. 2025</p>
-      <h1>Small software,<br />quietly made.</h1>
-      <p class="lede">
-        We make tools that respect your attention, your data, and your time.
-        No accounts. No tracking. No subscriptions. Just files on your machine.
-      </p>
-    </section>
+  <main class="workspace">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <input id="search" type="search" placeholder="Search notes…" aria-label="Search notes" />
+      </div>
+      <ul id="note-list" class="note-list"></ul>
+    </aside>
 
-    <section id="projects" class="projects">
-      <h2 class="section-label">Projects</h2>
-      <ol class="project-list" id="project-list"></ol>
-    </section>
+    <section class="editor" id="editor">
+      <div class="empty-state" id="empty-state">
+        <h2>No note selected</h2>
+        <p>Pick a note from the list, or create a new one to start writing.</p>
+      </div>
 
-    <section id="manifesto" class="manifesto">
-      <h2 class="section-label">Manifesto</h2>
-      <div class="prose">
-        <p>We believe the best software is the kind you forget is there — until you need it.</p>
-        <p>We believe your data is yours, that it should live on your machine, and that it
-           should outlive the company that made the tool. Everything we build exports to a
-           file you can read, edit, and keep.</p>
-        <p>We believe small is a feature. A tool that does one thing well will always beat a
-           tool that tries to do everything.</p>
-        <p>We believe in craft: in choosing the right word, the right color, the right amount
-           of whitespace. The details are the product.</p>
+      <div class="editor-pane" id="editor-pane" hidden>
+        <input id="note-title" class="note-title" type="text" placeholder="Untitled" />
+        <textarea id="note-body" class="note-body" placeholder="Start writing…"></textarea>
+        <div class="editor-footer">
+          <span id="note-meta" class="meta"></span>
+          <div class="editor-actions">
+            <button id="export-one" class="btn-ghost">Export .md</button>
+            <button id="delete-note" class="btn-danger">Delete</button>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="footer-inner">
-      <p>© <span id="year"></span> Understory Studio · Code under MIT · Words under CC BY-SA 4.0</p>
-      <p class="small">Made slowly, in the open.</p>
+      <p>© <span id="year"></span> <a href="https://FulledStacked.github.io/understory" style="color:inherit">Understory Studio</a> · Fieldnotes is part of the Understory family</p>
+      <p class="small">Your notes live in your browser. Export to keep them.</p>
     </div>
   </footer>
 

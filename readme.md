@@ -1,39 +1,29 @@
-# Understory Studio
+# Fieldnotes
 
-*Small software, quietly made.*
+*A local-first journal that writes to markdown files on your machine.*
 
-Understory Studio makes small, local-first, humane software. Tools that respect your
-data, your attention, and your time. No accounts. No tracking. No subscriptions.
-Just files on your machine.
+Part of [Understory Studio](https://FulledStacked.github.io/understory).
 
-## What we make
+## What it is
 
-- **Run in your browser or on your machine** — no servers, no accounts.
-- **Store your data as files** — markdown, JSON, HTML. Yours to keep.
-- **Do one thing well** — no feature creep, no bloat.
-- **Respect your attention** — no notifications, no dark patterns, no tracking.
+Fieldnotes is a small journal that runs entirely in your browser. No account, no server,
+no tracking. Notes live in your browser's IndexedDB — export them to markdown anytime.
 
-## Projects
+## Features
 
-| # | Project | What it is | Stack |
-|---|---------|------------|-------|
-| 01 | **Fieldnotes** | Local-first journal. Writes markdown to your disk. | Web, IndexedDB |
-| 02 | **Cairn** | Bookmark manager that lives in your browser. Export to HTML/JSON. | Web, IndexedDB |
-| 03 | **Loom** | Tiny static site generator. Markdown in, HTML out. | CLI, Node |
-| 04 | **Moss** | Colour palette builder with WCAG contrast checks. | Web |
-| 05 | **Kiln** | Small local database for web apps. JSON-shaped API. | JS library |
-| 06 | **Hush** | Minimal focus timer. One file, offline, no tracking. | Web |
-| 07 | **Understory CSS** | Small opinionated CSS starter. ~3KB, no build step. | CSS |
+- Local-first. No server, no account, no cloud.
+- Markdown export. One note or all notes.
+- Search by title or content.
+- Autosave as you type.
+- Cream / ink / moss aesthetic.
 
-## Live site
+## How to use
 
-**https://FulledStacked.github.io/understory**
+1. Open the app at `https://FulledStacked.github.io/fieldnotes/`
+2. Click **New note** to start writing
+3. Notes save automatically
+4. Click **Export .md** for the current note, or **Export all** for everything
 
 ## Licence
 
-- **Code:** MIT — see [LICENSE](LICENSE)
-- **Words and design:** CC BY-SA 4.0
-
-## Contact
-
-Open an issue on this repository. We read everything, we reply slowly.
+MIT — see [LICENSE](LICENSE)
